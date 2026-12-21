@@ -3,6 +3,8 @@
 [![GitHub release](https://img.shields.io/github/v/release/ZerouterAI/zerouter-mcp)](https://github.com/ZerouterAI/zerouter-mcp/releases)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.ZerouterAI%2Fzerouter--mcp-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.ZerouterAI/zerouter-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zerouterai-zerouter-mcp-213f5358/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zerouterai-zerouter-mcp-213f5358)
+
 
 **AI API gateway MCP for Claude, GPT, Gemini, Grok and Kimi via [Zerouter](https://www.zerouter.ai).**
 
